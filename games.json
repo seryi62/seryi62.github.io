@@ -1,0 +1,34 @@
+[
+    {
+        "title": "Разблокируй машинку",
+        "description": "Сногсшибательная пазл головоломка!",
+        "image": "images/game1.png",
+        "url": "https://www.rustore.ru/catalog/app/com.DefaultCompany.UnlockTheCar_V2"
+    },
+    {
+        "title": "Нубик возвращение монстров",
+        "description": "Нубик попал в мир монстров!",
+        "image": "images/game2.png",
+        "url": "https://www.rustore.ru/catalog/app/com.Seryi62.Nubikthereturnofmonsters"
+    },
+    {
+        "title": "Поиск слов – Поиск букв",
+        "description": "Захватывающая головоломка для тренировки мозга!",
+        "image": "images/game3.png",
+        "url": "https://www.rustore.ru/catalog/app/com.Seryi62.WordFinder"
+    },
+    {
+        "title": "Падение Черного Стика мена",
+        "description": "Игра про падение Стика и его друзей в огромной куче денег",
+        "image": "images/game4.png",
+        "url": "https://www.rustore.ru/catalog/app/com.Seryi62.StickmanFall"
+    },
+    {
+        "title": "Мяч прыгун - 3D Разрушитель",
+        "description": "Проведи шарик по пплатформам, если сможешь!",
+        "image": "images/game5.jpg",
+        "url": "https://www.rustore.ru/catalog/app/com.Seryi62.JumpBall"
+    }
+]
+
+
